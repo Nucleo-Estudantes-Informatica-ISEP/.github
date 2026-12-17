@@ -41,6 +41,8 @@ The presets require:
 | Unclassed `dev` | `unclassed-dev.json` |
 | Fallstack `main` | `fallstack-main.json` |
 | Fallstack `dev` | `fallstack-dev.json` |
+| NEI Talks website `main` | `nei-talks-web-main.json` |
+| NEI Talks website `dev` | `nei-talks-web-dev.json` |
 | Template SEI Website `main` | `template-sei-main.json` |
 | Template SEI Website `dev` | `template-sei-dev.json` |
 
