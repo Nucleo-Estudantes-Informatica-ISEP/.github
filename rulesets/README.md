@@ -45,6 +45,8 @@ The presets require:
 | NEI Talks website `dev` | `nei-talks-web-dev.json` |
 | Template SEI Website `main` | `template-sei-main.json` |
 | Template SEI Website `dev` | `template-sei-dev.json` |
+| GameJam website `main` | `gamejam-web-main.json` |
+| GameJam website `dev` | `gamejam-web-dev.json` |
 
 ## Workflow-centralization migration
 
